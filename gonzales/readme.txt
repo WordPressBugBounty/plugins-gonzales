@@ -4,7 +4,7 @@ Contributors: themeisle
 Requires at least: 5.6
 Tested up to: 7.1
 Requires PHP: 7.2
-Stable tag: 2.2.4
+Stable tag: 2.2.5
 License: GPLv2
 
 Increase the speed of the pages by disabling unused scripts (.JS) and styles (.CSS). Make your website REACTIVE!
@@ -55,6 +55,14 @@ If you want to help with the translation, please contact me through this site or
 Plugin security is a core priority for us. If you identify a potential vulnerability, we ask that you disclose it responsibly.
 
 == Changelog ==
+
+#####   Version 2.2.5 (2026-11-16)
+
+- Enhanced security
+- Updated dependencies
+
+
+
 
 #####   Version 2.2.4 (2026-10-20)
 
