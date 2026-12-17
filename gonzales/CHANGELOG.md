@@ -1,3 +1,7 @@
+#####   Version 2.2.6 (2026-12-17)
+
+- Updated dependencies
+
 #####   Version 2.2.5 (2026-11-16)
 
 - Enhanced security
